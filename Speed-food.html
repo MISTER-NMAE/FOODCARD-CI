@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speed Food CI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f7f7f7;
+}
+
+/* HEADER */
+header{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+/* MENU */
+nav{
+    background:gold;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+.menu li{
+    position:relative;
+}
+
+.menu li a{
+    display:block;
+    padding:15px 25px;
+    text-decoration:none;
+    color:brown;
+    font-weight:bold;
+}
+
+.menu li:hover{
+    background:#ffd700;
+}
+
+.menu ul{
+    display:none;
+    position:absolute;
+    background:white;
+    list-style:none;
+    min-width:200px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+}
+
+.menu li:hover ul{
+    display:block;
+}
+
+.menu ul li a{
+    color:black;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("images/img8.webp");
+    background-size:cover;
+    color:white;
+}
+
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    padding:15px 30px;
+    background:gold;
+    color:brown;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* GALERIE */
+.galerie{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:50px;
+}
+
+.galerie img{
+    width:300px;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.3);
+}
+
+/* SERVICES */
+.services{
+    text-align:center;
+    padding:50px;
+}
+
+.services h2{
+    margin-bottom:30px;
+    color:brown;
+}
+
+.cartes{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.carte{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+/* PROMOS */
+.promo{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:50px;
+}
+
+.promo h2{
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🍔 SPEED FOOD CI 🍟</h1>
+    <p>Rapide, Délicieux et Toujours Frais</p>
+</header>
+
+<nav>
+<ul class="menu">
+
+<li>
+<a href="Acceuil.html">ACCUEIL</a>
+<ul>
+<li><a href="#">Repas</a></li>
+<li><a href="#">Présentation générale</a></li>
+<li><a href="#">Plats par région</a></li>
+<li><a href="#">Autres</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">PRODUITS</a>
+<ul>
+<li><a href="#">Burgers</a></li>
+<li><a href="#">Pizzas</a></li>
+<li><a href="#">Sandwichs</a></li>
+<li><a href="#">Boissons</a></li>
+</ul>
+</li>
+
+<li>
+<a href="contact.html">CONTACT</a>
+<ul>
+<li><a href="#">Téléphone</a></li>
+<li><a href="#">WhatsApp</a></li>
+<li><a href="#">Facebook</a></li>
+<li><a href="#">Adresse</a></li>
+</ul>
+</li>
+
+<li>
+<a href="#">ACHATS</a>
+<ul>
+<li><a href="#">Commander</a></li>
+<li><a href="#">Panier</a></li>
+<li><a href="#">Paiement</a></li>
+<li><a href="#">Livraison</a></li>
+</ul>
+</li>
+
+</ul>
+</nav>
+
+<section class="hero">
+    <h2>Bienvenue chez Speed Food CI</h2>
+    <p>Découvrez les meilleurs plats préparés avec passion.</p>
+    <a href="#" class="btn">Commander Maintenant</a>
+</section>
+
+<section class="galerie">
+
+<img src="images/img8.webp" alt="Burger">
+<img src="images/img7.webp" alt="Pizza">
+<img src="images/img5.webp" alt="Poulet">
+
+</section>
+
+<section class="services">
+
+<h2>Nos Spécialités</h2>
+
+<div class="cartes">
+
+<div class="carte">
+<h3>🍔 Burgers</h3>
+<p>Des burgers généreux et savoureux.</p>
+</div>
+
+<div class="carte">
+<h3>🍕 Pizzas</h3>
+<p>Préparées avec des ingrédients frais.</p>
+</div>
+
+<div class="carte">
+<h3>🥤 Boissons</h3>
+<p>Un large choix pour accompagner vos repas.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="promo">
+
+<h2>🔥 Promotions du jour 🔥</h2>
+
+<p>Burger + Frites + Boisson = 2500 FCFA</p>
+<p>Pizza Familiale = 5000 FCFA</p>
+<p>Livraison offerte à partir de 10 000 FCFA</p>
+
+</section>
+
+<footer>
+<p>© 2026 Speed Food CI - Tous droits réservés</p>
+<p>📞 +225 01 50 71 72 67 | 📧 contact@speedfood.ci</p>
+</footer>
+
+</body>
+</html>
